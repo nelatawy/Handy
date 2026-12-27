@@ -32,16 +32,13 @@
 </div>
 
 ---
+https://github.com/user-attachments/assets/cd0e890d-9bf3-4aec-a441-de0142369560
 
 ## العربية
 
 *For the English version, scroll down to [English](#english).*
 
 هاندي منصة تربط الناس المحتاجة لخدمة منزلية بالفنيين المناسبين القريبين منها — بنفس فكرة تطبيقات توصيل الركاب، بس للسباكة والكهرباء والنجارة وغيرهم من الحرف. المستخدم ينشر طلبه، يستقبل عروض أسعار لحظية، يختار الفني المناسب، يتابع مهمته، ويدفع فقط بعد ما الشغل يخلص فعلاً. التطبيق يدعم العربية (RTL) والإنجليزية.
-
-### الفيديو التوضيحي
-
-[مشاهدة الفيديو التوضيحي](https://drive.google.com/file/d/1LbaJne4zyKY5bRBFEMpfDtU9MIU_-O2e/view?usp=sharing)
 
 ### لقطات الشاشة
 
@@ -160,10 +157,6 @@ cd frontend && npm run build
 *للنسخة العربية، ارجع إلى [العربية](#العربية).*
 
 Users post a repair or installation request with optional photos and a trade (`plumber`, `electrician`, `carpenter`, `it`). Nearby matching handymen receive it in real time over Socket.IO, quote a price, and compete live. Once the user picks an offer, they drive the job lifecycle (`Pending → Started → Finished`) and pay only after the work is confirmed done. Both Arabic (RTL) and English are supported in-app.
-
-### Demo
-
-[Watch demo video](https://drive.google.com/file/d/1LbaJne4zyKY5bRBFEMpfDtU9MIU_-O2e/view?usp=sharing)
 
 ### Screenshots
 
