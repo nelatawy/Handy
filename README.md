@@ -1,220 +1,295 @@
+<div align="center">
+
 # Handy | هاندي
 
-**فني موثوق، في متناول يدك.**
+**فني موثوق، في متناول يدك · A trust-first marketplace for home services**
 
-هاندي منصة تربط الناس المحتاجة لخدمة منزلية بالفنيين المناسبين القريبين منها — بنفس فكرة تطبيقات توصيل الركاب، بس للسباكة والكهرباء والنجاره و غيرهم من الحرف. المستخدم ينشر طلبه، يستقبل عروض أسعار لحظية، يختار الفني المناسب، يتابع مهمته، ويدفع فقط بعد ما الشغل يخلص فعلاً.
+منصة خدمات منزلية لحظية تربط المستخدمين بالفنيين القريبين — مبنية باستخدام Angular 21 و Flask و Socket.IO و PostgreSQL.
+
+<p>
+  <img src="https://img.shields.io/badge/Angular-21-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular 21" />
+  <img src="https://img.shields.io/badge/Python-Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Socket.IO-Realtime-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/PostgreSQL-Supabase-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/i18n-AR%20%7C%20EN-0284C7?style=flat-square" alt="Arabic and English" />
+</p>
+
+<p>
+  <a href="#العربية">العربية</a> ·
+  <a href="#english">English</a>
+</p>
+
+<p>
+  <a href="#الفيديو-التوضيحي">الفيديو</a> ·
+  <a href="#لقطات-الشاشة">لقطات الشاشة</a> ·
+  <a href="#المعمارية-والتقنيات-المستخدمة">التقنيات</a> ·
+  <a href="#إزاي-بتشتغل">إزاي بتشتغل</a> ·
+  <a href="#التشغيل-السريع">التشغيل السريع</a> ·
+  <a href="#التحقق-والاختبارات">الاختبارات</a> ·
+  <a href="#المستندات">المستندات</a>
+</p>
+
+</div>
+
+---
+
+## العربية
 
 *For the English version, scroll down to [English](#english).*
 
-Demo Video | فيديو توضيحي: https://drive.google.com/file/d/1LbaJne4zyKY5bRBFEMpfDtU9MIU_-O2e/view?usp=sharing
+هاندي منصة تربط الناس المحتاجة لخدمة منزلية بالفنيين المناسبين القريبين منها — بنفس فكرة تطبيقات توصيل الركاب، بس للسباكة والكهرباء والنجارة وغيرهم من الحرف. المستخدم ينشر طلبه، يستقبل عروض أسعار لحظية، يختار الفني المناسب، يتابع مهمته، ويدفع فقط بعد ما الشغل يخلص فعلاً. التطبيق يدعم العربية (RTL) والإنجليزية.
 
----
+### الفيديو التوضيحي
 
-## جدول المحتويات (العربية)
+[مشاهدة الفيديو التوضيحي](https://drive.google.com/file/d/1LbaJne4zyKY5bRBFEMpfDtU9MIU_-O2e/view?usp=sharing)
 
-- [الفكرة](#الفكرة)
-- [ليه هاندي](#ليه-هاندي)
-- [إزاي بتشتغل](#إزاي-بتشتغل)
-- [مراحل المهمة](#مراحل-المهمة)
-- [التقنيات المستخدمة](#التقنيات-المستخدمة)
-- [هيكل المشروع](#هيكل-المشروع)
-- [المستندات](#المستندات)
+### لقطات الشاشة
 
----
+![Screenshot 1](docs/screenshots/screenshot-1.png)
+![Screenshot 2](docs/screenshots/screenshot-2.png)
+![Screenshot 3](docs/screenshots/screenshot-3.png)
+![Screenshot 4](docs/screenshots/screenshot-4.png)
+![Screenshot 5](docs/screenshots/screenshot-5.png)
+![Screenshot 6](docs/screenshots/screenshot-6.png)
+![Screenshot 7](docs/screenshots/screenshot-7.png)
 
-## الفكرة
-
-| | |
-|---|---|
-| **المستخدم** | ينشر طلب ← يستقبل عروض لحظية من فنيين قريبين مناسبين ← يختار واحد ← يتابع المهمة ← يدفع فقط بعد الانتهاء ← يقيّم الفني |
-| **الفني** | له تخصص ثابت (سباك، كهربائي، نجار، تقنية معلومات) ← يشوف الطلبات المناسبة له لحظيًا ← يسعّر ← يتم اختياره ← يقبض عند الإنجاز ← يبني تقييمه العام |
-| **اللغات** | عربي (بتخطيط من اليمين لليسار) وإنجليزي، قابلين للتبديل داخل التطبيق |
-| **الألوان** | أزرق سماوي وأبيض، مع لمسات أخضر/أحمر للحالات |
-
-## لقطات الشاشة
-
-![Screenshot 1](screenshots/screenshot-1.png)
-![Screenshot 2](screenshots/screenshot-2.png)
-![Screenshot 3](screenshots/screenshot-3.png)
-![Screenshot 4](screenshots/screenshot-4.png)
-![Screenshot 5](screenshots/screenshot-5.png)
-![Screenshot 6](screenshots/screenshot-6.png)
-![Screenshot 7](screenshots/screenshot-7.png)
-
-## ليه هاندي
-
-سوق الخدمات المنزلية التقليدي شغّال على الكلام والتخمين: أسعار مش واضحة، فنيين مش موثوقين، ملهاش تقييمات حقيقية، وغالبًا بيتم طلب الدفع قبل ما حد يتأكد إن الشغل اتعمل صح. هاندي بيستبدل كل ده بمسار منظم — السعر يبان واضح من الأول، التقييمات حقيقية، والدفع ما بيتحصّلش غير بعد ما المستخدم يأكد إن المهمة خلصت.
-
-## إزاي بتشتغل
-
-### للمستخدم
-1. **إنشاء طلب** — وصف، صور اختيارية، ونوع الفني المطلوب. فيه زرار **اقتراح بالذكاء الاصطناعي** يقدر يحوّل وصف مبسط لوصف أوضح ويقترح نوع الفني المناسب.
-2. **استقبال عروض لحظية** — الطلب يتبث فورًا (عبر اتصالات لحظية مباشرة) للفنيين القريبين من نفس التخصص، وعروضهم (السعر، التقييم، عدد المهام المكتملة، وجود محل) تظهر كبطاقات فور وصولها.
-3. **اختيار فني** — اختيار عرض معين يخطّر الفني فورًا ويقفل الطلب أمام باقي الفنيين.
-4. **متابعة المهمة** — المستخدم هو اللي بينقّل المهمة بين حالاتها: **قيد الانتظار ← جارٍ التنفيذ ← مكتمل**.
-5. **الدفع عند الانتهاء** — ما بيتحصّلش غير لما المستخدم يأكد إن المهمة **مكتملة**، عن طريق Paymob (بطاقة أو محفظة إلكترونية، بما فيها فودافون كاش)، أو نقدًا.
-6. **تقييم الفني** — من 1 لـ 5 نجوم مع تعليق اختياري، بيظهر في بروفايل الفني العام.
-
-### للفني
-1. **يشوف الطلبات المناسبة** له لحظيًا، مفلترة حسب تخصصه.
-2. **يراجع الطلب** ويقبل أو يرفض — الوصف، الصور، وتفاصيل الموقع.
-3. **يسعّر شغله** — التطبيق بيضيف 5٪ رسوم منصة فوق سعره في السعر اللي يشوفه المستخدم؛ الفني بياخد سعره بالكامل من غير خصم.
-4. **يتم إخطاره** لو تم اختياره، ويبدأ الشغل لما المستخدم يأكد إن المهمة **جارٍ تنفيذها**.
-5. **يقبض فورًا** لما المستخدم يأكد إن المهمة **مكتملة** — الأرباح تضاف لرصيده داخل التطبيق، وقابلة للسحب عبر Paymob.
-6. **يبني تقييمه**، وممكن يضيف موقع محله (لو عنده) في بروفايله العام.
-
-## مراحل المهمة
-- المستخدم هو المحرّك الأساسي للمراحل (قيد الانتظار ← جارٍ التنفيذ ← مكتمل).
-- **الفني** يقدر يلغي المهمة بشكل مستقل في أي وقت قبل **الاكتمال**، ويتم إخطار المستخدم فورًا.
-- الدفع بيتحصّل فقط عند حالة **مكتمل** — فالإلغاء ماليش أي داعي لاسترجاع فلوس، لأنه أصلًا ماكانش اتخصم حاجة.
-
-## التقنيات المستخدمة
+### المعمارية والتقنيات المستخدمة
 
 | الطبقة | التقنية |
-|---|---|
-| **الواجهة الأمامية** | Angular 21 (مكونات standalone وإدارة حالة بالـ signals)، SCSS، `@ngx-translate` (عربي/إنجليزي مع دعم RTL)، اتصال لحظي عبر Socket.IO |
-| **الواجهة الخلفية** | Python + Flask (منظم على شكل blueprints)، `flask-socketio`، SQLAlchemy + Alembic |
-| **قاعدة البيانات** | PostgreSQL (مستضافة على Supabase) |
-| **التوثيق** | `flask-jwt-extended` وتشفير bcrypt لكلمات المرور |
-| **الاتصال اللحظي** | Socket.IO — لبث الطلبات، العروض، الاختيارات، تغيّر حالة المهمة، والإلغاءات، لحظة بلحظة |
-| **الدفع** | Paymob (بيئة تجريبية) — صفحة دفع مستضافة، تدعم البطاقات والمحافظ الإلكترونية؛ 5٪ رسوم منصة تضاف فوق سعر الفني |
-| **التحقق من الهاتف** | AuthEvo — رمز تحقق عبر واتساب، مع تيليغرام كبديل تلقائي عند تعذّر الوصول |
-| **المساعدة الذكية** | Gemini Flash — لتحسين وصف الطلب واقتراح نوع الفني المناسب |
-| **تخزين الصور** | Supabase Storage (رفع مباشر من المتصفح، بحد أقصى 5 صور لكل طلب) |
+| :--- | :--- |
+| الواجهة الأمامية | Angular 21 (مكونات standalone وإدارة حالة بالـ signals)، SCSS، `@ngx-translate` (عربي/إنجليزي مع دعم RTL)، `socket.io-client` |
+| الواجهة الخلفية | Python + Flask (blueprints)، `flask-socketio`، Marshmallow، SQLAlchemy + Alembic |
+| قاعدة البيانات | PostgreSQL (مستضافة على Supabase) |
+| التوثيق | `flask-jwt-extended` وتشفير bcrypt لكلمات المرور |
+| الاتصال اللحظي | Socket.IO (`eventlet` في الإنتاج، `threading` في `pytest`) |
+| الدفع | Paymob (صفحة دفع مستضافة، بطاقات ومحافظ إلكترونية)؛ 5٪ رسوم منصة تضاف فوق سعر الفني |
+| التحقق من الهاتف | AuthEvo — رمز تحقق عبر واتساب مع تيليغرام كبديل تلقائي |
+| المساعدة الذكية | Gemini Flash — لتحسين وصف الطلب واقتراح نوع الفني المناسب |
+| تخزين الصور | Supabase Storage (رفع مباشر من المتصفح، بحد أقصى 5 صور لكل طلب) |
 
-## هيكل المشروع
+<details>
+<summary>هيكل المشروع</summary>
 
 ```text
 Handy/
-├── README.md
-├── APP_DESCRIPTION.md      # المواصفة الكاملة للمنتج: الأدوار، المسارات، الأنظمة
-├── FRONTEND_PLAN.md        # معمارية الواجهة الأمامية، المراحل، وتعاقد الـ API
-├── BACKEND_PLAN.md         # معمارية الواجهة الخلفية، المراحل، وتعاقد الـ API
-├── MERGE_PLAN.md           # سجل التوفيق بين الواجهة الأمامية والخلفية
-├── backend/
-│   ├── app/
-│   ├── migrations/
-│   └── tests/
-├── frontend/
-│   ├── src/
-│   └── public/
+├── backend/       Flask REST & Socket.IO API، ترحيلات Alembic، سكربت بيانات تجريبية، اختبارات pytest
+├── frontend/      تطبيق Angular 21 (مسارات المستخدم والفني، عربي/إنجليزي، متغيرات SCSS)
+├── docs/          المواصفات، خطط المعمارية، تعاقد الـ API، قائمة النشر، البرومبتات، ولقطات الشاشة
+├── .agents/       مهارات التصميم للمشروع
+├── .claude/       روابط رمزية إلى .agents/skills/
+├── SKILLS.md      فهرس المهارات
 └── skills-lock.json
 ```
 
-## المستندات
+</details>
 
-- **[APP_DESCRIPTION.md](./APP_DESCRIPTION.md)** — المواصفة الكاملة للمنتج: أدوار المستخدمين، مسارات الطلب والمهمة، أنظمة الدفع والتقييم، والتحقق من الهاتف.
-- **[FRONTEND_PLAN.md](./FRONTEND_PLAN.md)** — معمارية Angular، هيكل الملفات، وتعاقد الـ API الرسمي (REST + WebSocket).
-- **[BACKEND_PLAN.md](./BACKEND_PLAN.md)** — معمارية Flask، نموذج البيانات، وتعاقد الـ API الموحّد.
+### إزاي بتشتغل
+
+| الدور | المسار |
+| :--- | :--- |
+| **المستخدم** | ينشر طلب (مع اقتراح ذكي وصور اختيارية) ← يستقبل عروض لحظية ← يختار فني ← يتابع المهمة (`قيد الانتظار ← جارٍ التنفيذ ← مكتمل`) ← يدفع عند الانتهاء (Paymob أو نقدًا) ← يقيّم الفني (1–5 نجوم) |
+| **الفني** | يشوف الطلبات حسب تخصصه ← يقبل أو يرفض ← يسعّر شغله (5٪ رسوم منصة تضاف على السعر الظاهر للمستخدم؛ الفني يقبض سعره كامل) ← يتم إخطاره عند الاختيار ← يضاف المبلغ لرصيده عند الاكتمال ← يسحب عبر Paymob |
+
+#### مراحل المهمة
+
+```text
+Pending ──▶ Started ──▶ Finished ──▶ (تحصيل الدفع + طلب التقييم)
+   │            │
+   └────────────┴──▶ Canceled (بواسطة المستخدم أو الفني — بدون تحصيل أي مبلغ)
+```
+
+الدفع بيتحصّل **فقط** عند حالة `Finished` — فالإلغاء لا يحتاج أي استرجاع أموال.
+
+### التشغيل السريع
+
+#### 1. الواجهة الخلفية (Backend)
+
+```bash
+cp backend/.env.example backend/.env
+# املأ DATABASE_URL و SECRET_KEY و JWT_SECRET_KEY ومفاتيح المزوّدين
+# (AUTHEVO_MODE و PAYMOB_MODE مضبوطين على mock للتطوير المحلي)
+
+cd backend
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt -r requirements-dev.txt
+flask --app run.py db upgrade
+python -m scripts.seed          # بيانات تجريبية اختيارية
+python run.py                   # http://localhost:5000 (REST + Socket.IO)
+```
+
+#### 2. الواجهة الأمامية (Frontend)
+
+```bash
+cd frontend
+npm ci
+npm start                       # http://localhost:4200 ويتصل بـ http://localhost:5000
+```
+
+> **ملاحظة:** ملف `frontend/src/environments/environment.ts` يتصل بـ `http://localhost:5000`، وملف `backend/.env.example` يضبط `FRONTEND_URL=http://localhost:4200` حتى يسمح CORS و Socket.IO لخادم التطوير المحلي.
+
+### التحقق والاختبارات
+
+```bash
+# اختبارات الـ backend (pytest)
+cd backend && pytest
+
+# اختبارات الـ frontend (Vitest)
+cd frontend && npm test
+
+# بناء نسخة الإنتاج للـ frontend
+cd frontend && npm run build
+```
+
+### المستندات
+
+| المستند | المحتوى |
+| :--- | :--- |
+| [APP_DESCRIPTION.md](docs/APP_DESCRIPTION.md) | المواصفة الكاملة للمنتج: الأدوار، المسارات، الدفع، التقييم، والتحقق من الهاتف |
+| [FRONTEND_PLAN.md](docs/FRONTEND_PLAN.md) | معمارية Angular، هيكل الملفات، وتعاقد الـ API |
+| [BACKEND_PLAN.md](docs/BACKEND_PLAN.md) | معمارية Flask، نموذج البيانات، وتعاقد الـ API الموحّد |
+| [api-contract.md](docs/api-contract.md) | تعاقد REST و Socket.IO المنفّذ والقيود المعروفة |
+| [MERGE_PLAN.md](docs/MERGE_PLAN.md) | سجل التوفيق بين الواجهة الأمامية والخلفية |
+| [DEPLOYMENT.md](docs/DEPLOYMENT.md) | قائمة التحقق للنشر على الإنتاج |
+| [prompts/](docs/prompts/) | البرومبتات الأصلية (`BACKEND_PROMPT.md`, `FRONTEND_PROMPT.md`) |
 
 ---
 
 ## English
 
-*للنسخة العربية، ارجع لأعلى الصفحة.*
+*للنسخة العربية، ارجع إلى [العربية](#العربية).*
 
-**A trust-first marketplace for home services.**
+Users post a repair or installation request with optional photos and a trade (`plumber`, `electrician`, `carpenter`, `it`). Nearby matching handymen receive it in real time over Socket.IO, quote a price, and compete live. Once the user picks an offer, they drive the job lifecycle (`Pending → Started → Finished`) and pay only after the work is confirmed done. Both Arabic (RTL) and English are supported in-app.
 
-Handy connects people who need repair or installation work done with verified, nearby handymen — think of it as an Uber-style flow for plumbers, electricians, carpenters, and IT technicians. Users post a job, get live price offers, pick a worker, and pay only once the work is actually finished.
+### Demo
 
-### Table of Contents
-
-- [Overview](#overview)
-- [Why Handy](#why-handy)
-- [How It Works](#how-it-works)
-- [Job Lifecycle](#job-lifecycle)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Documentation](#documentation)
-
-### Overview
-
-| | |
-|---|---|
-| **Users** | Post a job → get live offers from nearby matching handymen → choose one → track the job → pay only when finished → rate the handyman |
-| **Handymen** | Have a fixed trade (Plumber, Electrician, Carpenter, IT) → see matching requests in real time → quote a price → get selected → get paid on completion → build a public rating |
-| **Languages** | Arabic (RTL) and English, switchable in-app |
-| **Theme** | Sky-blue & white, with green/red semantic accents |
+[Watch demo video](https://drive.google.com/file/d/1LbaJne4zyKY5bRBFEMpfDtU9MIU_-O2e/view?usp=sharing)
 
 ### Screenshots
 
-![Screenshot 1](screenshots/screenshot-1.png)
-![Screenshot 2](screenshots/screenshot-2.png)
-![Screenshot 3](screenshots/screenshot-3.png)
-![Screenshot 4](screenshots/screenshot-4.png)
-![Screenshot 5](screenshots/screenshot-5.png)
-![Screenshot 6](screenshots/screenshot-6.png)
-![Screenshot 7](screenshots/screenshot-7.png)
+![Screenshot 1](docs/screenshots/screenshot-1.png)
+![Screenshot 2](docs/screenshots/screenshot-2.png)
+![Screenshot 3](docs/screenshots/screenshot-3.png)
+![Screenshot 4](docs/screenshots/screenshot-4.png)
+![Screenshot 5](docs/screenshots/screenshot-5.png)
+![Screenshot 6](docs/screenshots/screenshot-6.png)
+![Screenshot 7](docs/screenshots/screenshot-7.png)
 
-### Why Handy
+### Architecture and stack
 
-The traditional local home-services market runs on word of mouth and guesswork: unclear pricing, unverified workers, no real reviews, and payment that's often demanded before the job is trusted to be done. Handy replaces that with a structured flow — clear pricing shown up front, real ratings, and payment that's only ever charged after the user confirms the job is finished.
+The Angular 21 client communicates with a Flask backend over REST (JWT auth) and Socket.IO. Requests, offers, selections, job-status changes, cancellations, and payment confirmations are pushed in real time to user, request, and trade-scoped rooms.
 
-### How It Works
+| Layer | Technology |
+| :--- | :--- |
+| Frontend | Angular 21 (standalone components, signals), SCSS, `@ngx-translate` (AR/EN, RTL), `socket.io-client` |
+| Backend | Python + Flask (blueprints), `flask-socketio`, Marshmallow, SQLAlchemy + Alembic |
+| Database | PostgreSQL (Supabase-hosted) |
+| Auth | `flask-jwt-extended`, bcrypt |
+| Realtime | Socket.IO (`eventlet` in production, `threading` in `pytest`) |
+| Payments | Paymob (hosted checkout, cards & mobile wallets); 5% platform fee added on top of worker quote |
+| Phone verification | AuthEvo (WhatsApp OTP with Telegram fallback) |
+| AI assistance | Gemini Flash (polishes request description and suggests worker type) |
+| Image storage | Supabase Storage (client-side upload, max 5 images per request) |
 
-**For users**
-1. **Create a request** — description, optional photos, and a worker type. An **AI Suggestion** button (Gemini Flash) can turn a rough description into a polished one and recommend the right worker type.
-2. **Get live offers** — the request broadcasts in real time to nearby matching handymen; their offers (price, rating, completed jobs, shop info) stream in as cards live.
-3. **Choose a handyman** — picking one notifies them instantly and closes the request to everyone else.
-4. **Track the job** — move it through its lifecycle yourself: Pending → Started → Finished.
-5. **Pay on completion** — charged only when you mark the job *Finished*, via Paymob (card or wallet, including Vodafone Cash) or cash.
-6. **Rate the handyman** — 1–5 stars plus an optional comment, feeding their public profile.
+<details>
+<summary>Repository layout</summary>
 
-**For handymen**
-1. **See matching requests** in real time, filtered to your trade.
-2. **Review and accept or decline** — description, photos, and location context.
-3. **Quote your price** — the app adds a 5% platform fee on top for the user's display price; you receive exactly what you quoted.
-4. **Get notified** if chosen, and start work once the user marks the job *Started*.
-5. **Get paid** the moment the user marks the job *Finished* — funds land in your in-app balance, withdrawable via Paymob.
-6. **Build your rating** and optionally list a shop location on your public profile.
-
-### Job Lifecycle
-
+```text
+Handy/
+├── backend/       Flask REST & Socket.IO API, Alembic migrations, seed script, pytest suite
+├── frontend/      Angular 21 web app (user & worker flows, AR/EN i18n, SCSS design tokens)
+├── docs/          Specs, architecture plans, API contract, deployment checklist, prompts, screenshots
+├── .agents/       Project design skills
+├── .claude/       Symlinks to .agents/skills/
+├── SKILLS.md      Skill index
+└── skills-lock.json
 ```
+
+</details>
+
+### How it works
+
+| Role | Flow |
+| :--- | :--- |
+| **User** | Post a request (optional AI suggestion + photos) → receive live offers → choose a handyman → track job (`Pending → Started → Finished`) → pay on completion (Paymob or cash) → rate 1–5 stars |
+| **Handyman** | Filter requests by fixed trade → accept or decline → quote a price (5% fee added for user; worker receives full quote) → get notified on selection → receive balance credit on completion → withdraw via Paymob |
+
+#### Job lifecycle
+
+```text
 Pending ──▶ Started ──▶ Finished ──▶ (payment charged, rating prompt)
    │            │
    └────────────┴──▶ Canceled (by user or handyman — no payment ever taken)
 ```
 
-- Driven mainly by the **user** (Pending → Started → Finished).
-- The **handyman** can independently cancel at any point before *Finished*; the user is notified in real time.
-- Payment is charged **only** at *Finished* — so a cancellation never requires a refund, since no money was ever taken.
+Payment is charged **only** at `Finished`, so cancellations never require refunds.
 
-### Tech Stack
+### Quick start
 
-| Layer | Technology |
-|---|---|
-| **Frontend** | Angular 21 (standalone components, signals), SCSS, `@ngx-translate` (AR/EN, RTL), `socket.io-client` |
-| **Backend** | Python + Flask (blueprints), `flask-socketio`, SQLAlchemy + Alembic |
-| **Database** | PostgreSQL (Supabase-hosted) |
-| **Auth** | `flask-jwt-extended`, bcrypt |
-| **Realtime** | WebSockets via Socket.IO — live requests, offers, selections, job-status changes, cancellations |
-| **Payments** | Paymob (sandbox) — hosted-checkout redirect, handles cards and mobile wallets; 5% platform fee added on top of the worker's price |
-| **Phone verification** | AuthEvo — OTP over WhatsApp, automatic Telegram fallback |
-| **AI assistance** | Gemini Flash — description polishing + worker-type suggestion |
-| **Image storage** | Supabase Storage (client-side upload, max 5 images per request) |
+#### 1. Backend server
 
-### Project Structure
+```bash
+cp backend/.env.example backend/.env
+# Fill in DATABASE_URL, SECRET_KEY, JWT_SECRET_KEY, and provider keys
+# (AUTHEVO_MODE and PAYMOB_MODE default to mock for local dev)
 
-```text
-Handy/
-├── README.md
-├── APP_DESCRIPTION.md      # Full product spec: roles, flows, systems
-├── FRONTEND_PLAN.md        # Frontend architecture, phases, API contract
-├── BACKEND_PLAN.md         # Backend architecture, phases, API contract
-├── MERGE_PLAN.md           # Frontend↔backend reconciliation log
-├── backend/
-│   ├── app/
-│   ├── migrations/
-│   └── tests/
-├── frontend/
-│   ├── src/
-│   └── public/
-└── skills-lock.json
+cd backend
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt -r requirements-dev.txt
+flask --app run.py db upgrade
+python -m scripts.seed          # Optional sample data
+python run.py                   # http://localhost:5000 (REST + Socket.IO)
+```
+
+#### 2. Frontend web app
+
+```bash
+cd frontend
+npm ci
+npm start                       # http://localhost:4200, targets http://localhost:5000
+```
+
+> **Note:** `frontend/src/environments/environment.ts` points to `http://localhost:5000`. `backend/.env.example` sets `FRONTEND_URL=http://localhost:4200` so CORS and Socket.IO allow the local Angular dev server.
+
+### API overview
+
+Full request/response schemas and known limitations are documented in [docs/api-contract.md](docs/api-contract.md).
+
+| Group | Endpoints |
+| :--- | :--- |
+| Auth | `POST /api/auth/register`, `POST /api/auth/login` |
+| OTP | `POST /api/otp/send`, `POST /api/otp/verify` |
+| AI | `POST /api/ai-suggest` |
+| Requests & offers | `POST /api/requests`, `GET /api/requests/mine`, `GET /api/requests/<id>`, `GET /api/requests/<id>/offers`, `POST /api/requests/<id>/offer`, `POST /api/requests/<id>/decline`, `POST /api/requests/<id>/choose`, `POST /api/requests/<id>/cancel` |
+| Jobs & ratings | `GET /api/jobs/active`, `GET /api/jobs/<id>`, `PATCH /api/jobs/<id>/status`, `POST /api/jobs/<id>/cancel`, `POST /api/jobs/<id>/rate`, `POST /api/jobs/<id>/payout` |
+| Payments & webhooks | `GET /api/payments/history`, `POST /api/webhooks/paymob` |
+| Users | `GET /api/users/me`, `PUT /api/users/me` |
+| Workers | `GET /api/workers/me/requests`, `GET /api/workers/me`, `PUT /api/workers/me`, `GET /api/workers/me/earnings`, `GET /api/workers/<id>`, `GET /api/workers/<id>/ratings` |
+
+Socket.IO events emitted by the server: `new_request`, `request_closed`, `new_offer`, `offer_chosen`, `offer_rejected`, `job_status_changed`, `job_canceled_by_user`, `job_canceled_by_worker`, `payment_confirmed`, and `payment_failed`.
+
+### Verification
+
+```bash
+# Backend tests (pytest)
+cd backend && pytest
+
+# Frontend unit tests (Vitest)
+cd frontend && npm test
+
+# Frontend production build
+cd frontend && npm run build
 ```
 
 ### Documentation
 
-- **[APP_DESCRIPTION.md](./APP_DESCRIPTION.md)** — full product spec: user roles, request/job flows, payment and rating systems, phone verification.
-- **[FRONTEND_PLAN.md](./FRONTEND_PLAN.md)** — Angular architecture, folder structure, and the authoritative REST/WebSocket API contract.
-- **[BACKEND_PLAN.md](./BACKEND_PLAN.md)** — Flask architecture, data model, and the reconciled API contract.
+| Document | Contents |
+| :--- | :--- |
+| [APP_DESCRIPTION.md](docs/APP_DESCRIPTION.md) | Full product spec: roles, flows, payments, ratings, OTP |
+| [FRONTEND_PLAN.md](docs/FRONTEND_PLAN.md) | Angular architecture, folder structure, and API contract |
+| [BACKEND_PLAN.md](docs/BACKEND_PLAN.md) | Flask architecture, data model, and reconciled API contract |
+| [api-contract.md](docs/api-contract.md) | Implemented REST and Socket.IO contract and known limitations |
+| [MERGE_PLAN.md](docs/MERGE_PLAN.md) | Frontend ↔ backend reconciliation log |
+| [DEPLOYMENT.md](docs/DEPLOYMENT.md) | Production deployment checklist |
+| [prompts/](docs/prompts/) | Original build prompts (`BACKEND_PROMPT.md`, `FRONTEND_PROMPT.md`) |
